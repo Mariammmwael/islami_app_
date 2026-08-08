@@ -112,7 +112,7 @@ class HadithTab extends StatelessWidget {
       hadethLines.removeAt(0);
       List<String> content = hadethLines;
 
-      print(title);
+      //print(title);
       HadethModel hadethModel = HadethModel(title, content);
       allAhadeth.add(hadethModel);
     }
