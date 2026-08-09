@@ -24,7 +24,7 @@ class MyApp extends StatelessWidget {
       theme: MyThemeData.lightTheme,
       darkTheme: MyThemeData.darkTheme,
       themeMode: ThemeMode.light,
-      initialRoute: Home.homeRoute,
+      initialRoute: OnBoardingScreen.route,
       routes: {
         OnBoardingScreen.route: (_) => OnBoardingScreen(),
         Home.homeRoute: (_) => Home(),
@@ -34,6 +34,3 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-
-//core | utils
-// features

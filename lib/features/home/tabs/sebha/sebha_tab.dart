@@ -98,9 +98,7 @@ class _SebhaTabState extends State<SebhaTab> {
                 height: 50,
               ),
             ),
-            //const SizedBox(height: 20),
-            //Expanded(
-            // child:
+
             Center(
               child: GestureDetector(
                 onTap: onSebhaTap,
